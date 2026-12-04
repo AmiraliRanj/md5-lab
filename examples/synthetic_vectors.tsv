@@ -1,0 +1,4 @@
+# Synthetic, non-secret classroom examples.
+# Each non-comment line is: message<TAB>expected MD5 digest
+synthetic-classroom-message	aa866335408b445c92ec2e3527a560e0
+public-demo-note	8b5c4e384cf46adb072128b1bd9aeb56

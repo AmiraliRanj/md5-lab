@@ -1,0 +1,8 @@
+/build/
+/build-manual/
+/.DS_Store
+*.swp
+*.user
+/md5Project-by-AmiraliRanjbar.cpp
+/wordlist.txt.txt
+/*.pdf
